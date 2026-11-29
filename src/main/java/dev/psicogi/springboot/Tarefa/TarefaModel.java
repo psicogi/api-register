@@ -23,3 +23,4 @@ public class TarefaModel {
     @OneToMany(mappedBy = "task")
     private List<PessoaModel> helpers;
 }
+
