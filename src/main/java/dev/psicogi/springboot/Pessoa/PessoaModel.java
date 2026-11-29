@@ -17,6 +17,7 @@ public class PessoaModel {
     private Long id;
     private String name;
     private int age;
+    @Column(unique = true)
     private String email;
 
     @ManyToOne
