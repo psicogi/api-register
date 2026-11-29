@@ -1,4 +1,6 @@
 package dev.psicogi.springboot.Tarefa;
 
-public class TarefaRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface TarefaRepository extends JpaRepository<TarefaModel, Long> {
 }
